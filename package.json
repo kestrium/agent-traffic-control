@@ -1,0 +1,18 @@
+{
+  "name": "agent-traffic-control",
+  "version": "0.1.0",
+  "description": "Hooks that let several coding agents share one machine without running it out of memory or editing the same repo",
+  "license": "MIT",
+  "author": "Maverick Jackson",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

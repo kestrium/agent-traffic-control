@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [{ "type": "command", "command": "node /path/to/agent-traffic-control/src/memory-gate.ts", "timeout": 120 }]
+      },
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [{ "type": "command", "command": "node /path/to/agent-traffic-control/src/repo-lock.ts", "timeout": 10 }]
+      }
+    ]
+  }
+}

@@ -17,7 +17,7 @@ I built this after seven agents working in parallel pushed a 24 GB laptop into i
 You need Node 22.18 or newer, which runs TypeScript directly.
 
 ```bash
-git clone https://github.com/maverick-jackson/agent-traffic-control.git
+git clone https://github.com/kestrium/agent-traffic-control.git
 ```
 
 **Claude Code:** merge [examples/claude-settings.json](examples/claude-settings.json) into `~/.claude/settings.json` and put in your path.

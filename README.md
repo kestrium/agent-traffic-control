@@ -20,7 +20,7 @@ You need Node 22.18 or newer, which runs TypeScript directly.
 git clone https://github.com/kestrium/agent-traffic-control.git
 ```
 
-**Claude Code:** merge [examples/claude-settings.json](examples/claude-settings.json) into `~/.claude/settings.json` and put in your path.
+**Claude Code:** Merge [examples/claude-settings.json](examples/claude-settings.json) into `~/.claude/settings.json`, replacing `/path/to/agent-traffic-control` with the full path to your cloned copy.
 
 **Other agents:** any tool that sends a hook call as JSON on standard input can use these. Set `ATC_AGENT` to a name for it. Replies use the Claude Code format, or the Cursor format when the call has a `cursor_version`.
 
